@@ -1,0 +1,17 @@
+node_modules/
+dist/
+target/
+*.class
+*.jar
+*.war
+*.log
+.DS_Store
+.idea/
+.vscode/
+*.iml
+nul
+mes/nul
+mes/target/
+mes/web/
+.env.local
+.env.*.local

@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN" "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.example.campusnotice.mapper.NoticeCommentMapper">
+
+    <resultMap id="BaseResultMap" type="com.example.campusnotice.entity.NoticeComment">
+        <id column="id" property="id"/>
+        <result column="notice_id" property="noticeId"/>
+        <result column="user_id" property="userId"/>
+        <result column="content" property="content"/>
+        <result column="parent_id" property="parentId"/>
+        <result column="is_delete" property="isDelete"/>
+        <result column="create_time" property="createTime"/>
+        <result column="user_name" property="userName"/>
+        <result column="user_stu_no" property="userStuNo"/>
+        <result column="avatar" property="avatar"/>
+        <result column="reply_user_name" property="replyToUserName"/>
+    </resultMap>
+
+    <select id="selectByNoticeId" resultMap="BaseResultMap">
+        SELECT c.*,
+               u.name AS user_name, u.stu_no AS user_stu_no, u.avatar AS avatar,
+               ru.name AS reply_user_name
+        FROM notice_comment c
+        LEFT JOIN user u ON c.user_id = u.id
+        LEFT JOIN notice_comment pc ON c.parent_id = pc.id
+        LEFT JOIN user ru ON pc.user_id = ru.id
+        WHERE c.notice_id = #{noticeId} AND c.is_delete = 0
+        ORDER BY c.create_time ASC
+    </select>
+
+    <select id="selectAll" resultMap="BaseResultMap">
+        SELECT c.*, u.name AS user_name, u.stu_no AS user_stu_no, u.avatar AS avatar
+        FROM notice_comment c
+        LEFT JOIN user u ON c.user_id = u.id
+        ORDER BY c.create_time DESC
+    </select>
+
+    <select id="selectById" resultMap="BaseResultMap">
+        SELECT c.*, u.name AS user_name, u.stu_no AS user_stu_no, u.avatar AS avatar
+        FROM notice_comment c
+        LEFT JOIN user u ON c.user_id = u.id
+        WHERE c.id = #{id}
+    </select>
+
+    <insert id="insert" parameterType="com.example.campusnotice.entity.NoticeComment" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO notice_comment (notice_id, user_id, content, parent_id)
+        VALUES (#{noticeId}, #{userId}, #{content}, #{parentId})
+    </insert>
+
+    <update id="delete">
+        UPDATE notice_comment SET is_delete = 1 WHERE id = #{id}
+    </update>
+
+    <update id="deleteByParentId">
+        UPDATE notice_comment SET is_delete = 1 WHERE parent_id = #{parentId}
+    </update>
+
+    <select id="selectByUserId" resultMap="BaseResultMap">
+        SELECT c.*, u.name AS user_name, u.stu_no AS user_stu_no, u.avatar AS avatar
+        FROM notice_comment c
+        LEFT JOIN user u ON c.user_id = u.id
+        WHERE c.user_id = #{userId}
+        ORDER BY c.create_time DESC
+    </select>
+
+    <resultMap id="CommentVOMap" type="com.example.campusnotice.entity.CommentVO">
+        <id column="id" property="id"/>
+        <result column="notice_id" property="noticeId"/>
+        <result column="user_id" property="userId"/>
+        <result column="content" property="content"/>
+        <result column="is_delete" property="isDelete"/>
+        <result column="create_time" property="createTime"/>
+        <result column="user_name" property="userName"/>
+        <result column="user_stu_no" property="userStuNo"/>
+        <result column="avatar" property="avatar"/>
+        <result column="notice_title" property="noticeTitle"/>
+        <result column="category_name" property="categoryName"/>
+    </resultMap>
+
+    <select id="selectByUserIdWithNotice" resultMap="CommentVOMap">
+        SELECT c.*, u.name AS user_name, u.stu_no AS user_stu_no, u.avatar AS avatar,
+               n.title AS notice_title, nc.category_name
+        FROM notice_comment c
+        LEFT JOIN user u ON c.user_id = u.id
+        LEFT JOIN notice n ON c.notice_id = n.id
+        LEFT JOIN notice_category nc ON n.category_id = nc.id
+        WHERE c.user_id = #{userId}
+        ORDER BY c.create_time DESC
+    </select>
+
+</mapper>

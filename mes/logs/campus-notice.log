@@ -1,0 +1,21 @@
+2026-06-18 12:12:51.951 INFO  [system] [] c.e.c.CampusNoticeApplication - Starting CampusNoticeApplication using Java 25.0.1 with PID 10868 (D:\work\xiangmu\mes\target\classes started by yeran in D:\work\xiangmu\mes)
+2026-06-18 12:12:51.954 INFO  [system] [] c.e.c.CampusNoticeApplication - The following 1 profile is active: "dev"
+2026-06-18 12:12:52.261 INFO  [system] [] o.h.validator.internal.util.Version - HV000001: Hibernate Validator 9.0.1.Final
+2026-06-18 12:12:52.897 INFO  [system] [] o.s.d.r.c.RepositoryConfigurationDelegate - Multiple Spring Data modules found, entering strict repository configuration mode
+2026-06-18 12:12:52.900 INFO  [system] [] o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-06-18 12:12:52.940 INFO  [system] [] o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 17 ms. Found 0 Redis repository interfaces.
+2026-06-18 12:12:53.602 INFO  [system] [] o.s.boot.tomcat.TomcatWebServer - Tomcat initialized with port 8080 (http)
+2026-06-18 12:12:53.614 INFO  [system] [] o.a.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-06-18 12:12:53.616 INFO  [system] [] o.a.catalina.core.StandardService - Starting service [Tomcat]
+2026-06-18 12:12:53.616 INFO  [system] [] o.a.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/11.0.21]
+2026-06-18 12:12:53.662 INFO  [system] [] o.s.b.w.c.s.WebApplicationContextInitializer - Root WebApplicationContext: initialization completed in 1662 ms
+2026-06-18 12:12:54.962 INFO  [system] [] o.s.b.a.e.web.EndpointLinksResolver - Exposing 3 endpoints beneath base path '/actuator'
+2026-06-18 12:12:55.010 INFO  [system] [] o.a.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-06-18 12:12:55.035 INFO  [system] [] o.s.boot.tomcat.TomcatWebServer - Tomcat started on port 8080 (http) with context path '/'
+2026-06-18 12:12:55.045 INFO  [system] [] c.e.c.CampusNoticeApplication - Started CampusNoticeApplication in 3.763 seconds (process running for 4.624)
+2026-06-18 12:12:55.146 INFO  [system] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-06-18 12:12:55.502 INFO  [system] [] com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@673a5aa7
+2026-06-18 12:12:55.508 INFO  [system] [] com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-06-18 12:30:50.609 INFO  [system] [] o.a.c.c.C.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-06-18 12:30:50.609 INFO  [system] [] o.s.web.servlet.DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-06-18 12:30:50.610 INFO  [system] [] o.s.web.servlet.DispatcherServlet - Completed initialization in 1 ms

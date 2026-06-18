@@ -1,0 +1,12 @@
+target/
+*.jar
+*.war
+*.log
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+node_modules/
+.DS_Store
+docker-compose.yml

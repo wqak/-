@@ -1,0 +1,87 @@
+:root {
+  /* Background colors - Light */
+  --at-bg-primary: #ffffff;
+  --at-bg-secondary: #f8f9fa;
+  --at-bg-card: #ffffff;
+  --at-bg-elevated: #f0f0f0;
+  --at-bg-hover: #e8e8e8;
+  --at-bg-dark: #fafafa;
+  --at-bg-input: #ffffff;
+  --at-bg-dropdown: #ffffff;
+
+  /* Text colors */
+  --at-text-primary: #0f172a;
+  --at-text-secondary: #475569;
+  --at-text-tertiary: #64748B;
+  --at-text-muted: #94A3B8;
+  --at-text-body: #334155;
+
+  /* Border colors */
+  --at-border: #d1d5db;
+  --at-border-subtle: #e5e7eb;
+
+  /* Accent - Teal (#009589) */
+  --at-primary: #009589;
+  --at-primary-hover: #00B4A5;
+  --at-primary-subtle: #003D38;
+  --at-primary-bg: rgba(0, 149, 137, 0.1);
+
+  /* Text on primary/gradient backgrounds */
+  --at-on-primary: #ffffff;
+
+  /* Glass effects */
+  --at-glass-bg: rgba(255, 255, 255, 0.8);
+  --at-glass-border: rgba(0, 0, 0, 0.08);
+  --at-glass-hover: rgba(255, 255, 255, 0.9);
+
+  /* Shadows */
+  --at-shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --at-shadow: 0 4px 24px rgba(0, 0, 0, 0.1);
+  --at-shadow-md: 0 4px 16px rgba(0, 0, 0, 0.1);
+  --at-shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.15);
+  --at-shadow-xl: 0 20px 60px rgba(0, 0, 0, 0.2);
+  --at-shadow-dropdown: 0 8px 32px rgba(0, 0, 0, 0.12);
+
+  /* Border radius */
+  --at-radius-sm: 6px;
+  --at-radius-md: 8px;
+  --at-radius-lg: 12px;
+
+  /* Gradients */
+  --at-gradient-primary: linear-gradient(135deg, #009589 0%, #00B4A5 100%);
+  --at-gradient-horizontal: linear-gradient(90deg, #009589, #00B4A5);
+
+  /* Font sizes */
+  --at-font-xs: 12px;
+  --at-font-sm: 13px;
+  --at-font-base: 14px;
+  --at-font-lg: 16px;
+  --at-font-xl: 18px;
+  --at-font-2xl: 24px;
+  --at-font-3xl: 32px;
+
+  /* Spacing */
+  --at-space-xs: 4px;
+  --at-space-sm: 8px;
+  --at-space-md: 12px;
+  --at-space-lg: 16px;
+  --at-space-xl: 20px;
+  --at-space-2xl: 24px;
+  --at-space-3xl: 30px;
+  --at-space-4xl: 40px;
+
+  /* Status colors */
+  --at-success: #22c55e;
+  --at-danger: #ef4444;
+  --at-warning: #f59e0b;
+
+  /* Breakpoints (for reference — used in @media queries) */
+  /* --at-bp-xs: 576px;
+     --at-bp-sm: 768px;
+     --at-bp-md: 992px;
+     --at-bp-lg: 1200px; */
+
+  /* Layout */
+  --at-sidebar-width: 200px;
+  --at-sidebar-collapsed-width: 64px;
+}
