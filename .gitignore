@@ -13,5 +13,8 @@ nul
 mes/nul
 mes/target/
 mes/web/
+__pycache__/
+*.pyc
+logs/
 .env.local
 .env.*.local
